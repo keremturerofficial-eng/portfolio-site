@@ -39,18 +39,18 @@ export default function Home() {
           <h2 className="text-3xl font-light mb-16 tracking-wide text-gray-200">Work</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
 
-            {/* Nilara */}
+            {/* Aelia */}
             <div className="flex flex-col gap-4">
               <div className="aspect-video w-full bg-white/5 relative">
                 <VideoEmbed
-                  videoId="dx3TV1QQ-2Q"
-                  title="Project Nilara"
-                  poster="/thumbnails/Nilara.jpg"
+                  videoId="l27aeWB48QU"
+                  title="Project Aelia"
+                  poster="/thumbnails/Aelia.jpeg"
                 />
               </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Nilara</p>
+              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Aelia</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                "Project Nilara" A conceptual social-first commercial created for NILARA, a fictional ultra-luxury residential compound located on the Mediterranean North Coast.
+                Oanki Studio approaches every subject it tackles as the creation of a unique world. We do not view our products merely as merchandise; we consider the psychology of everyone involved in the journey from production to consumption. Lifestyle is the core concept behind Oanki Studio; our creations emerge from deep research, thorough analysis, and an unwavering commitment to aesthetics.
               </p>
             </div>
 
@@ -84,18 +84,18 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Aelia */}
+            {/* Schwarzform */}
             <div className="flex flex-col gap-4">
               <div className="aspect-video w-full bg-white/5 relative">
                 <VideoEmbed
-                  videoId="l27aeWB48QU"
-                  title="Project Aelia"
-                  poster="/thumbnails/Aelia.jpeg"
+                  videoId="AtRbkH86Kdo"
+                  title="Schwarzform - web site AD by Oanki Studio"
+                  poster="/thumbnails/schwarzform.png"
                 />
               </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Aelia</p>
+              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Schwarzform</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                Oanki Studio approaches every subject it tackles as the creation of a unique world. We do not view our products merely as merchandise; we consider the psychology of everyone involved in the journey from production to consumption. Lifestyle is the core concept behind Oanki Studio; our creations emerge from deep research, thorough analysis, and an unwavering commitment to aesthetics.
+                Pure form. Pure black. Berlin aesthetic.
               </p>
             </div>
 
