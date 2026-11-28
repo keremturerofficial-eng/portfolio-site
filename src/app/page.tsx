@@ -11,15 +11,15 @@ export default function Home() {
           <div className="relative aspect-[4/5] w-full max-w-md mx-auto md:mx-0">
             <Image
               src="/Kerem_Turer_shot.jpeg"
-              alt="Kerem Turer - Creative Director & Concept Architect"
+              alt="Kerem Türer - Creative Director | AI Film, Sound & Post-Production"
               fill
               className="object-cover"
               priority
             />
           </div>
           <div className="flex flex-col gap-6 text-left">
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tight">
-              Kerem Turer <br />Creative Director & Concept Architect
+            <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
+              Kerem Türer <br />Creative Director | AI Film, Sound & Post-Production
             </h1>
             <p className="text-xl md:text-2xl text-gray-400 font-light">
               Bringing creative awareness to AI
