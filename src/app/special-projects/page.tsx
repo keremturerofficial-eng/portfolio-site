@@ -37,40 +37,6 @@ export default function SpecialProjects() {
               </p>
             </div>
 
-            {/* Life Engine white paper */}
-            <div className="flex flex-col gap-4">
-              <a
-                href="https://drive.google.com/file/d/1X6hlMpMXyFORXbYIpx8Rp4gZvj-SQphi/view?usp=drive_link"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group aspect-video w-full bg-white/5 relative flex items-center justify-center border border-white/10 hover:border-white/40 transition-colors duration-300"
-              >
-                <span className="px-6 text-center text-lg md:text-xl font-light tracking-wide text-gray-300 transition-colors duration-300 group-hover:text-white">
-                  Life Engine <br /> Project White Paper
-                </span>
-              </a>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">
-                Life Engine &mdash; Project White Paper (PDF)
-              </p>
-            </div>
-
-            {/* Aegris-Micro Deep Tech Pitch Deck */}
-            <div className="flex flex-col gap-4">
-              <a
-                href="https://drive.google.com/file/d/1GdblhnBV_IRQCkrl4I-2W7-RweegYTc8/view?usp=drive_link"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group aspect-video w-full bg-white/5 relative flex items-center justify-center border border-white/10 hover:border-white/40 transition-colors duration-300"
-              >
-                <span className="px-6 text-center text-lg md:text-xl font-light tracking-wide text-gray-300 transition-colors duration-300 group-hover:text-white">
-                  Aegris-Micro <br /> Deep Tech Pitch Deck
-                </span>
-              </a>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">
-                Aegris-Micro &mdash; Deep Tech Pitch Deck (PDF)
-              </p>
-            </div>
-
           </div>
         </div>
       </section>
