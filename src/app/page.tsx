@@ -50,7 +50,7 @@ export default function Home() {
               </div>
               <p className="text-sm text-gray-400 uppercase tracking-widest">Project Aelia</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                Oanki Studio approaches every subject it tackles as the creation of a unique world. We do not view our products merely as merchandise; we consider the psychology of everyone involved in the journey from production to consumption. Lifestyle is the core concept behind Oanki Studio; our creations emerge from deep research, thorough analysis, and an unwavering commitment to aesthetics.
+                Silk dancing in the desert. This serves as an example of how a high-production commercial film can be executed using AI.
               </p>
             </div>
 
@@ -80,7 +80,7 @@ export default function Home() {
               </div>
               <p className="text-sm text-gray-400 uppercase tracking-widest">Project Uruo Winery</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                URUO isn&apos;t a wine that exists yet &mdash; it&apos;s a concept film built to explore how far AI-native production can go when paired with real technical accuracy. Every stage of red winemaking is represented as it actually happens: hand harvest, crush and destem, cold maceration, temperature-controlled fermentation, malolactic conversion, lab analysis, and bottling &mdash; sequenced and detailed the way a real cellar would run it.
+                AI-powered filmmaking meets the technical precision of a winery, tracing the process of red wine production from harvest to bottling.
               </p>
             </div>
 
