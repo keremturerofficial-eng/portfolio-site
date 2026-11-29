@@ -69,6 +69,21 @@ export default function Home() {
               </p>
             </div>
 
+            {/* IONI Dental */}
+            <div className="flex flex-col gap-4">
+              <div className="aspect-video w-full bg-white/5 relative">
+                <VideoEmbed
+                  videoId="3BZW-13Su04"
+                  title="PROJECT IONI DENTAL"
+                  poster="/thumbnails/IONI.jpeg"
+                />
+              </div>
+              <p className="text-sm text-gray-400 uppercase tracking-widest">PROJECT IONI DENTAL</p>
+              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
+                This commercial was created for IONI Dental Center, a fictional brand designed from scratch to demonstrate the pinnacle of AI-powered production to the B2B market and creative agencies.
+              </p>
+            </div>
+
             {/* Uruo Winery */}
             <div className="flex flex-col gap-4">
               <div className="aspect-video w-full bg-white/5 relative">
@@ -81,21 +96,6 @@ export default function Home() {
               <p className="text-sm text-gray-400 uppercase tracking-widest">Project Uruo Winery</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
                 AI-powered filmmaking meets the technical precision of a winery, tracing the process of red wine production from harvest to bottling.
-              </p>
-            </div>
-
-            {/* Nilara */}
-            <div className="flex flex-col gap-4">
-              <div className="aspect-video w-full bg-white/5 relative">
-                <VideoEmbed
-                  videoId="dx3TV1QQ-2Q"
-                  title="PROJECT NILARA"
-                  poster="/thumbnails/Nilara.jpg"
-                />
-              </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">PROJECT NILARA</p>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                A conceptual social-first commercial created for NILARA, a fictional ultra-luxury residential compound located on the Mediterranean North Coast.
               </p>
             </div>
 
