@@ -84,18 +84,18 @@ export default function Home() {
               </p>
             </div>
 
-            {/* Schwarzform */}
+            {/* Nilara */}
             <div className="flex flex-col gap-4">
               <div className="aspect-video w-full bg-white/5 relative">
                 <VideoEmbed
-                  videoId="AtRbkH86Kdo"
-                  title="Schwarzform - web site AD by Oanki Studio"
-                  poster="/thumbnails/schwarzform.png"
+                  videoId="dx3TV1QQ-2Q"
+                  title="PROJECT NILARA"
+                  poster="/thumbnails/Nilara.jpg"
                 />
               </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Schwarzform</p>
+              <p className="text-sm text-gray-400 uppercase tracking-widest">PROJECT NILARA</p>
               <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                Pure form. Pure black. Berlin aesthetic.
+                A conceptual social-first commercial created for NILARA, a fictional ultra-luxury residential compound located on the Mediterranean North Coast.
               </p>
             </div>
 
