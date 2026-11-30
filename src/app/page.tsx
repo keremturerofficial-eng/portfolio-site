@@ -90,7 +90,7 @@ export default function Home() {
                 <VideoEmbed
                   videoId="3BZW-13Su04"
                   title="PROJECT IONI DENTAL"
-                  poster="/thumbnails/IONI.jpeg"
+                  poster="/thumbnails/IONI.jpg"
                 />
               </div>
               <p className="text-sm text-gray-400 uppercase tracking-widest">PROJECT IONI DENTAL</p>
