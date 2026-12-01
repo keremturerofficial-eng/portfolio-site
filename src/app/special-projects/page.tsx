@@ -12,7 +12,7 @@ export default function SpecialProjects() {
             <div className="flex flex-col gap-4">
               <div className="aspect-video w-full bg-white/5 relative">
                 <VideoEmbed
-                  videoId="ztKb8-L07go"
+                  videoId="d81X48ZTFE0"
                   title="Project Arctic Leviathan"
                   poster="/thumbnails/Arctic_Leviathan.jpeg"
                 />
