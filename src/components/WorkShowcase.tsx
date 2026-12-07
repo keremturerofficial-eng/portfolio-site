@@ -49,7 +49,7 @@ const WORKS: WorkItem[] = [
   {
     id: "ioni-dental",
     videoId: "3BZW-13Su04",
-    title: "PROJECT IONI DENTAL",
+    title: "Project Ioni Dental",
     poster: "/thumbnails/IONI.jpg",
     description:
       "This commercial was created for IONI Dental Center, a fictional brand designed from scratch to demonstrate the pinnacle of AI-powered production to the B2B market and creative agencies.",
