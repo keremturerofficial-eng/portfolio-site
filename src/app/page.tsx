@@ -1,123 +1,125 @@
 import Image from "next/image";
-import VideoEmbed from "@/components/VideoEmbed";
+import WorkShowcase from "@/components/WorkShowcase";
+import CopyEmailButton from "@/components/CopyEmailButton";
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex flex-col bg-black">
-
-      {/* 1. HERO BÖLÜMÜ */}
-      <section className="min-h-screen flex items-center justify-center px-8 md:px-24">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 w-full max-w-7xl items-center">
-          <div className="relative aspect-[4/5] w-full max-w-md mx-auto md:mx-0">
-            <Image
-              src="/Kerem_Turer_shot.jpeg"
-              alt="Kerem Türer - Creative Director | AI Film, Sound & Post-Production"
-              fill
-              className="object-cover"
-              priority
-            />
-          </div>
-          <div className="flex flex-col gap-6 text-left">
-            <h1 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight">
-              Kerem Türer <br />Creative Director | AI Film, Sound & Post-Production
+    <main className="flex flex-col bg-[var(--bg-canvas)]">
+      {/* 1. EDITORIAL INTRO BLOCK */}
+      <section className="py-12 md:py-20">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-8 px-[clamp(20px,4vw,64px)] md:grid-cols-12 md:gap-6">
+          <div className="flex flex-col gap-6 md:col-span-7 lg:col-span-8">
+            <h1 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.75rem)] font-medium leading-[1.15] tracking-[-0.025em] text-[var(--text-primary)]">
+              Kerem Türer — Creative Director | AI Film, Sound &amp; Post-Production
             </h1>
-            <p className="text-xl md:text-2xl text-gray-400 font-light">
+
+            <p className="max-w-[62ch] text-[0.9375rem] leading-[1.65] text-[var(--text-secondary)]">
               Bringing creative awareness to AI
             </p>
-            <nav aria-label="Links" className="flex flex-wrap gap-x-8 gap-y-3 text-sm uppercase tracking-widest text-gray-400">
-              <a href="https://www.youtube.com/@oankistudio" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Portfolio</a>
-              <a href="https://www.linkedin.com/in/oankistudio/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
-              <a href="https://keremturer.substack.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">O Anki Newsletter</a>
+
+            <div className="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                href="#work"
+                className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
+              >
+                Watch Showreel
+              </a>
+              <CopyEmailButton variant="compact" />
+            </div>
+
+            <nav
+              aria-label="External links"
+              className="flex flex-wrap gap-x-6 gap-y-2 border-t border-[var(--border-subtle)] pt-4"
+            >
+              <a
+                href="https://www.youtube.com/@oankistudio"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              >
+                Portfolio
+              </a>
+              <a
+                href="https://www.linkedin.com/in/oankistudio/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              >
+                LinkedIn
+              </a>
+              <a
+                href="https://keremturer.substack.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+              >
+                O Anki Newsletter
+              </a>
             </nav>
           </div>
-        </div>
-      </section>
 
-      {/* 2. WORK BÖLÜMÜ */}
-      <section className="py-32 px-8 md:px-24 border-t border-white/10">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl font-light mb-16 tracking-wide text-gray-200">Work</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-16">
-
-            {/* Aelia */}
-            <div className="flex flex-col gap-4">
-              <div className="aspect-video w-full bg-white/5 relative">
-                <VideoEmbed
-                  videoId="l27aeWB48QU"
-                  title="Project Aelia"
-                  poster="/thumbnails/Aelia.jpeg"
-                />
-              </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Aelia</p>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                Silk dancing in the desert. This serves as an example of how a high-production commercial film can be executed using AI.
-              </p>
+          <div className="md:col-span-5 lg:col-span-4">
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-sm border border-[var(--border-subtle)] bg-[var(--bg-surface)] md:ml-auto md:mr-0">
+              <Image
+                src="/Kerem_Turer_shot.jpeg"
+                alt="Kerem Türer - Creative Director | AI Film, Sound & Post-Production"
+                fill
+                sizes="(min-width: 768px) 33vw, 100vw"
+                className="object-cover"
+                priority
+              />
             </div>
-
-            {/* Schneetraum Eis */}
-            <div className="flex flex-col gap-4">
-              <div className="aspect-video w-full bg-white/5 relative">
-                <VideoEmbed
-                  videoId="mfPxJq_ZToE"
-                  title="Project Schneetraum Eis"
-                  poster="/thumbnails/schneetraum-eis.jpeg"
-                />
-              </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Schneetraum Eis</p>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                This mockumentary commercial tells the story of Helmer Schneider and the accidental creation of Schneetraum Eis.
-              </p>
-            </div>
-
-            {/* Uruo Winery */}
-            <div className="flex flex-col gap-4">
-              <div className="aspect-video w-full bg-white/5 relative">
-                <VideoEmbed
-                  videoId="MdvbbFcIFwk"
-                  title="Project Uruo Winery"
-                  poster="/thumbnails/uruo-winery.png"
-                />
-              </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">Project Uruo Winery</p>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                AI-powered filmmaking meets the technical precision of a winery, tracing the process of red wine production from harvest to bottling.
-              </p>
-            </div>
-
-            {/* IONI Dental */}
-            <div className="flex flex-col gap-4">
-              <div className="aspect-video w-full bg-white/5 relative">
-                <VideoEmbed
-                  videoId="3BZW-13Su04"
-                  title="PROJECT IONI DENTAL"
-                  poster="/thumbnails/IONI.jpg"
-                />
-              </div>
-              <p className="text-sm text-gray-400 uppercase tracking-widest">PROJECT IONI DENTAL</p>
-              <p className="text-sm text-gray-500 leading-relaxed max-w-md">
-                This commercial was created for IONI Dental Center, a fictional brand designed from scratch to demonstrate the pinnacle of AI-powered production to the B2B market and creative agencies.
-              </p>
-            </div>
-
           </div>
         </div>
       </section>
 
-      {/* 3. İLETİŞİM BÖLÜMÜ */}
-      <section className="min-h-[50vh] flex flex-col items-center justify-center gap-12 border-t border-white/10 px-8">
-        <a
-          href="mailto:info@keremturer.com"
-          className="text-4xl md:text-7xl font-bold tracking-tighter text-white/50 hover:text-white transition-colors duration-500"
-        >
-          info@keremturer.com
-        </a>
-        <nav aria-label="Links" className="flex flex-wrap justify-center gap-x-8 gap-y-3 text-sm uppercase tracking-widest text-gray-400">
-          <a href="https://www.youtube.com/@oankistudio" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Portfolio</a>
-          <a href="https://www.linkedin.com/in/oankistudio/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">LinkedIn</a>
-          <a href="https://keremturer.substack.com/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">O Anki Newsletter</a>
-        </nav>
-      </section>
+      {/* 2. WORK SECTION WITH CATEGORY FILTER */}
+      <WorkShowcase />
 
+      {/* 3. CONTACT SECTION */}
+      <section
+        id="contact"
+        className="border-t border-[var(--border-subtle)] py-16 md:py-24"
+      >
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-6 px-[clamp(20px,4vw,64px)] md:grid-cols-12 md:items-end">
+          <div className="flex flex-col gap-4 md:col-span-8">
+            <h2 className="font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-muted)]">
+              Direct Contact
+            </h2>
+            <CopyEmailButton variant="display" />
+          </div>
+
+          <nav
+            aria-label="Contact links"
+            className="flex flex-wrap gap-x-6 gap-y-2 md:col-span-4 md:justify-end"
+          >
+            <a
+              href="https://www.youtube.com/@oankistudio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            >
+              Portfolio
+            </a>
+            <a
+              href="https://www.linkedin.com/in/oankistudio/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://keremturer.substack.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="editorial-link inline-flex min-h-[44px] items-center font-mono text-xs uppercase tracking-[0.04em] text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            >
+              O Anki Newsletter
+            </a>
+          </nav>
+        </div>
+      </section>
     </main>
   );
 }
