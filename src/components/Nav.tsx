@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { href: "/#work", label: "Work", match: "/" },
   { href: "/music-videos", label: "Music Videos", match: "/music-videos" },
   { href: "/special-projects", label: "Personal Files", match: "/special-projects" },
-  { href: "/thinking", label: "Thinking", match: "/thinking" },
   { href: "/#contact", label: "Contact", match: null },
 ];
 
