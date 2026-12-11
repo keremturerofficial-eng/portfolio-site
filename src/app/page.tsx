@@ -1,6 +1,7 @@
 import Image from "next/image";
 import WorkShowcase from "@/components/WorkShowcase";
 import CopyEmailButton from "@/components/CopyEmailButton";
+import VideoEmbed from "@/components/VideoEmbed";
 
 export default function Home() {
   return (
@@ -19,7 +20,7 @@ export default function Home() {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="#work"
+                href="#showreel"
                 className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
               >
                 Watch Showreel
@@ -73,7 +74,30 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 2. WORK SECTION WITH CATEGORY FILTER */}
+      {/* 1.5 FEATURED SHOWREEL */}
+      <section id="showreel" className="border-t border-[var(--border-subtle)] py-12 md:py-16">
+        <div className="mx-auto max-w-[1400px] px-[clamp(20px,4vw,64px)]">
+          <div className="mb-6 flex items-baseline justify-between gap-4">
+            <h2 className="font-mono text-xs uppercase tracking-[0.06em] text-[var(--accent-primary)]">
+              Oanki Studio Showreel
+            </h2>
+            <span className="font-mono text-xs tracking-[0.04em] text-[var(--text-muted)]">
+              Featured Reel
+            </span>
+          </div>
+
+          <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+            <VideoEmbed
+              videoId="MMuH9DMt8Do"
+              title="Oanki Studio Showreel"
+              poster="/thumbnails/new_show_thumb.jpg"
+              sizes="(min-width: 1400px) 1272px, 100vw"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* 2. SELECTED WORKS */}
       <WorkShowcase />
 
       {/* 3. CONTACT SECTION */}

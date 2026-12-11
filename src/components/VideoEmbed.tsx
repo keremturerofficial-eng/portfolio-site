@@ -8,9 +8,16 @@ type VideoEmbedProps = {
   title: string;
   /** Optional custom poster image (e.g. "/thumbnails/kinetiq.jpg"). Falls back to YouTube's own thumbnail. */
   poster?: string;
+  /** Optional responsive image sizes attribute. */
+  sizes?: string;
 };
 
-export default function VideoEmbed({ videoId, title, poster }: VideoEmbedProps) {
+export default function VideoEmbed({
+  videoId,
+  title,
+  poster,
+  sizes = "(min-width: 768px) 50vw, 100vw",
+}: VideoEmbedProps) {
   const [playing, setPlaying] = useState(false);
   const [posterSrc, setPosterSrc] = useState(
     poster ?? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`
@@ -39,7 +46,7 @@ export default function VideoEmbed({ videoId, title, poster }: VideoEmbedProps) 
         src={posterSrc}
         alt={title}
         fill
-        sizes="(min-width: 768px) 50vw, 100vw"
+        sizes={sizes}
         className="cinema-thumb object-cover"
         onError={() => {
           // maxresdefault.jpg doesn't exist for every upload; hqdefault.jpg always does.
