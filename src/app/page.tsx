@@ -86,13 +86,16 @@ export default function Home() {
             </span>
           </div>
 
-          <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-            <VideoEmbed
-              videoId="MMuH9DMt8Do"
-              title="Oanki Studio Showreel"
-              poster="/thumbnails/new_show_thumb.jpg"
-              sizes="(min-width: 1400px) 1272px, 100vw"
-            />
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:gap-6">
+            <article className="cinema-card flex flex-col gap-4 md:col-span-6">
+              <div className="relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+                <VideoEmbed
+                  videoId="cB7ASy5fdOo"
+                  title="Oanki Studio Showreel"
+                  poster="/thumbnails/new_show_thumb.jpg"
+                />
+              </div>
+            </article>
           </div>
         </div>
       </section>
