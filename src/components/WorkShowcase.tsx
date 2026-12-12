@@ -50,34 +50,13 @@ const WORKS: WorkItem[] = [
 
 export default function WorkShowcase() {
   return (
-    <section
-      id="selected-works"
-      className="border-t border-[var(--border-subtle)] py-16 md:py-24"
-    >
+    <section id="selected-works" className="py-12 md:py-20">
       <div className="mx-auto max-w-[1400px] px-[clamp(20px,4vw,64px)]">
         {/* Section Header */}
-        <div className="mb-10 flex flex-col gap-4 border-b border-[var(--border-subtle)] pb-4 md:mb-12 md:flex-row md:items-end md:justify-between">
-          <h2 className="text-[clamp(1.25rem,2vw,1.65rem)] font-medium leading-[1.25] tracking-[-0.015em] text-[var(--text-primary)]">
+        <div className="mb-10 border-b border-[var(--border-subtle)] pb-4 md:mb-12">
+          <h1 className="text-[clamp(1.75rem,3.2vw,2.75rem)] font-medium leading-[1.15] tracking-[-0.025em] text-[var(--text-primary)]">
             Selected Works
-          </h2>
-
-          <div
-            role="tablist"
-            aria-label="Portfolio section"
-            className="flex items-center"
-          >
-            <span
-              role="tab"
-              aria-selected="true"
-              className="relative inline-flex min-h-[44px] items-center px-1 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)]"
-            >
-              Selected Works
-              <span
-                aria-hidden="true"
-                className="absolute right-0 -bottom-[17px] left-0 hidden h-[1px] bg-[var(--accent-primary)] md:block"
-              />
-            </span>
-          </div>
+          </h1>
         </div>
 
         {/* 12-Column Editorial Cinema Grid */}

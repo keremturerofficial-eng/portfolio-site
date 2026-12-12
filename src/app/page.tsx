@@ -1,5 +1,4 @@
 import Image from "next/image";
-import WorkShowcase from "@/components/WorkShowcase";
 import CopyEmailButton from "@/components/CopyEmailButton";
 import VideoEmbed from "@/components/VideoEmbed";
 
@@ -86,24 +85,18 @@ export default function Home() {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 md:grid-cols-12 md:gap-6">
-            <article className="cinema-card flex flex-col gap-4 md:col-span-6">
-              <div className="relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
-                <VideoEmbed
-                  videoId="cB7ASy5fdOo"
-                  title="Oanki Studio Showreel"
-                  poster="/thumbnails/new_show_thumb.jpg"
-                />
-              </div>
-            </article>
+          <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
+            <VideoEmbed
+              videoId="cB7ASy5fdOo"
+              title="Oanki Studio Showreel"
+              poster="/thumbnails/new_show_thumb.jpg"
+              sizes="(min-width: 1400px) 1272px, 100vw"
+            />
           </div>
         </div>
       </section>
 
-      {/* 2. SELECTED WORKS */}
-      <WorkShowcase />
-
-      {/* 3. CONTACT SECTION */}
+      {/* 2. CONTACT SECTION */}
       <section
         id="contact"
         className="border-t border-[var(--border-subtle)] py-16 md:py-24"
