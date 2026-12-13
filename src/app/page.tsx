@@ -87,7 +87,7 @@ export default function Home() {
 
           <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
             <VideoEmbed
-              videoId="cB7ASy5fdOo"
+              videoId="PcjtaYPRJ88"
               title="Oanki Studio Showreel"
               poster="/thumbnails/new_show_thumb.jpg"
               sizes="(min-width: 1400px) 1272px, 100vw"
