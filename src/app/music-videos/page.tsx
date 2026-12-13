@@ -17,7 +17,7 @@ export default function MusicVideos() {
             <article className="cinema-card flex flex-col gap-4 md:col-span-6">
               <div className="relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
                 <VideoEmbed
-                  videoId="eIhHZsvrX38"
+                  videoId="3jSydmLGdPQ"
                   title="Turn That Light Down — AI Music Video by Oanki Studio"
                   poster="/thumbnails/turn_tuhumb.jpeg"
                 />
