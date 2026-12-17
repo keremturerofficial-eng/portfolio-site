@@ -87,7 +87,7 @@ export default function Home() {
 
           <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
             <VideoEmbed
-              videoId="hn4f8EXeVOo"
+              videoId="846XfAoqPiI"
               title="The Well"
               poster="/thumbnails/the_well_thumbnail.png"
               sizes="(min-width: 1400px) 1272px, 100vw"
