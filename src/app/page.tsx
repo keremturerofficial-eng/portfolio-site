@@ -19,10 +19,10 @@ export default function Home() {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="#showreel"
+                href="#the-well"
                 className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
               >
-                Watch Showreel
+                Watch The Well
               </a>
               <CopyEmailButton variant="compact" />
             </div>
@@ -73,26 +73,30 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 1.5 FEATURED SHOWREEL */}
-      <section id="showreel" className="border-t border-[var(--border-subtle)] py-12 md:py-16">
+      {/* 1.5 FEATURED FILM: THE WELL */}
+      <section id="the-well" className="border-t border-[var(--border-subtle)] py-12 md:py-16">
         <div className="mx-auto max-w-[1400px] px-[clamp(20px,4vw,64px)]">
           <div className="mb-6 flex items-baseline justify-between gap-4">
             <h2 className="font-mono text-xs uppercase tracking-[0.06em] text-[var(--accent-primary)]">
-              Oanki Studio Showreel
+              The Well
             </h2>
             <span className="font-mono text-xs tracking-[0.04em] text-[var(--text-muted)]">
-              Featured Reel
+              Featured Film
             </span>
           </div>
 
           <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
             <VideoEmbed
-              videoId="PcjtaYPRJ88"
-              title="Oanki Studio Showreel"
-              poster="/thumbnails/new_show_thumb.jpg"
+              videoId="hn4f8EXeVOo"
+              title="The Well"
+              poster="/thumbnails/the_well_thumbnail.png"
               sizes="(min-width: 1400px) 1272px, 100vw"
             />
           </div>
+
+          <p className="mt-6 max-w-[78ch] text-[0.9375rem] leading-[1.65] text-[var(--text-secondary)]">
+            Faced with barren lands and dwindling hope, the village elders become complicit in a lie concocted by Mehmet Efendi to revitalize the village’s economy. The only person capable of bringing this fabrication to life is a 15-year-old boy—a true prodigy. As news of the manufactured miracle spreads, travelers arrive and trade begins to flourish, offering a new lease on life to a community that had run out of options. However, when a skeptical journalist begins to investigate, the boundaries between survival, faith, and deception collapse, and the process—built upon a lie that had once breathed new life into the village—comes to a tragic end.
+          </p>
         </div>
       </section>
 
