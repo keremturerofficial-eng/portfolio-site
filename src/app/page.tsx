@@ -59,12 +59,12 @@ export default function Home() {
           </div>
 
           <div className="md:col-span-5 lg:col-span-4">
-            <div className="relative mx-auto aspect-[4/5] w-full max-w-sm border border-[var(--border-subtle)] bg-[var(--bg-surface)] md:ml-auto md:mr-0">
+            <div className="relative mx-auto aspect-[4/5] w-full max-w-[192px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] md:ml-auto md:mr-0">
               <Image
                 src="/Kerem_Turer_shot.jpeg"
                 alt="Kerem Türer - Creative Director | AI Film, Sound & Post-Production"
                 fill
-                sizes="(min-width: 768px) 33vw, 100vw"
+                sizes="192px"
                 className="object-cover"
                 priority
               />
