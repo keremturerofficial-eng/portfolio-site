@@ -8,8 +8,8 @@ export default function Home() {
       {/* 1. EDITORIAL INTRO BLOCK */}
       <section className="py-12 md:py-20">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-8 px-[clamp(20px,4vw,64px)] md:grid-cols-12 md:gap-6">
-          <div className="flex flex-col gap-6 md:col-span-7 lg:col-span-8">
-            <h1 className="max-w-[24ch] text-[clamp(1.75rem,3.2vw,2.75rem)] font-medium leading-[1.15] tracking-[-0.025em] text-[var(--text-primary)]">
+          <div className="flex flex-col gap-6 md:col-span-8 lg:col-span-9">
+            <h1 className="text-[clamp(1.1rem,1.75vw,1.65rem)] font-medium leading-[1.2] tracking-[-0.025em] text-[var(--text-primary)] lg:whitespace-nowrap">
               Kerem Türer — Creative Director | AI Film, Sound &amp; Post-Production
             </h1>
 
@@ -58,7 +58,7 @@ export default function Home() {
             </nav>
           </div>
 
-          <div className="md:col-span-5 lg:col-span-4">
+          <div className="md:col-span-4 lg:col-span-3">
             <div className="relative mx-auto aspect-[4/5] w-full max-w-[192px] border border-[var(--border-subtle)] bg-[var(--bg-surface)] md:ml-auto md:mr-0">
               <Image
                 src="/Kerem_Turer_shot.png"
