@@ -89,7 +89,7 @@ export default function Home() {
             <VideoEmbed
               videoId="7j_oNNlnYs0"
               title="The Well"
-              poster="/thumbnails/the_well_thumbnail.png"
+              poster="/thumbnails/the_well_thumbnail.jpg"
               sizes="(min-width: 1400px) 1272px, 100vw"
             />
           </div>
