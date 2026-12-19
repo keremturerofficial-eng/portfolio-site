@@ -94,7 +94,7 @@ export default function Home() {
             />
           </div>
 
-          <p className="mt-6 max-w-[78ch] text-[0.9375rem] leading-[1.65] text-[var(--text-secondary)]">
+          <p className="mt-6 w-full text-[0.9375rem] leading-[1.65] text-[var(--text-secondary)]">
             Faced with barren lands and dwindling hope, the village elders become complicit in a lie concocted by Mehmet Efendi to revitalize the village’s economy. The only person capable of bringing this fabrication to life is a 15-year-old boy—a true prodigy. As news of the manufactured miracle spreads, travelers arrive and trade begins to flourish, offering a new lease on life to a community that had run out of options. However, when a skeptical journalist begins to investigate, the boundaries between survival, faith, and deception collapse, and the process—built upon a lie that had once breathed new life into the village—comes to a tragic end.
           </p>
         </div>
