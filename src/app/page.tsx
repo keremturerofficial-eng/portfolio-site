@@ -20,7 +20,7 @@ export default function Home() {
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
                 href="#showreel"
-                className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
+                className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] transition-colors duration-200 hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
               >
                 Watch Oanki Showreel 2027
               </a>
