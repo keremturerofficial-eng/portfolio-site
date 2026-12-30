@@ -18,45 +18,37 @@ interface WorkItem {
   title: string;
   poster: string;
   description: string;
-  role: string;
+  role?: string;
 }
 
 const WORKS: WorkItem[] = [
   {
-    id: "aelia",
-    videoId: "l27aeWB48QU",
-    title: "Project Aelia",
-    poster: "/thumbnails/Aelia.jpeg",
-    description:
-      "Silk dancing in the desert. This serves as an example of how a high-production commercial film can be executed using AI.",
-    role: "Director / AI Production",
+    id: "unit-circle",
+    videoId: "JF88Eko2hfA",
+    title: "The Unit Circle — Where Sine and Cosine Come From",
+    poster: "/thumbnails/Unit_circle.png",
+    description: "Where do sine and cosine actually come from?",
   },
   {
-    id: "schneetraum-eis",
-    videoId: "mfPxJq_ZToE",
-    title: "Project Schneetraum Eis",
-    poster: "/thumbnails/schneetraum-eis.jpeg",
-    description:
-      "This mockumentary commercial tells the story of Helmer Schneider and the accidental creation of Schneetraum Eis.",
-    role: "Director / Sound & Post",
+    id: "story-of-bicycle",
+    videoId: "NiHhSu1QGDY",
+    title: "The Story of Bicycle",
+    poster: "/thumbnails/Bicycle_story.jpeg",
+    description: "What happens when a volcano sneezes?",
   },
   {
-    id: "uruo-winery",
-    videoId: "MdvbbFcIFwk",
-    title: "Project Uruo Winery",
-    poster: "/thumbnails/uruo-winery.png",
-    description:
-      "AI-powered filmmaking meets the technical precision of a winery, tracing the process of red wine production from harvest to bottling.",
-    role: "Director / AI Production",
+    id: "the-well",
+    videoId: "7j_oNNlnYs0",
+    title: "The Well",
+    poster: "/thumbnails/the_well_thumbnail.jpg",
+    description: "This is an example of story design.",
   },
   {
-    id: "ioni-dental",
-    videoId: "3BZW-13Su04",
-    title: "Project Ioni Dental",
-    poster: "/thumbnails/IONI.jpg",
-    description:
-      "This commercial was created for IONI Dental Center, a fictional brand designed from scratch to demonstrate the pinnacle of AI-powered production to the B2B market and creative agencies.",
-    role: "Creative Director / AI Production",
+    id: "diving",
+    videoId: "BBQ7N7AG0j0",
+    title: "Diving",
+    poster: "/thumbnails/Diving.jpeg",
+    description: "Original Composition & Audiovisual Interpretation",
   },
 ];
 
@@ -94,9 +86,11 @@ export default function WorkShowcase() {
                   <CardTitle className="text-[1.125rem] font-medium leading-[1.35] text-[var(--text-primary)]">
                     {work.title}
                   </CardTitle>
-                  <span className="font-mono text-xs tracking-[0.04em] text-[var(--text-muted)]">
-                    {work.role}
-                  </span>
+                  {work.role && (
+                    <span className="font-mono text-xs tracking-[0.04em] text-[var(--text-muted)]">
+                      {work.role}
+                    </span>
+                  )}
                 </div>
               </CardHeader>
 

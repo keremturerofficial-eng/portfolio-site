@@ -19,10 +19,10 @@ export default function Home() {
 
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <a
-                href="#showreel"
+                href="#arctic-leviathan"
                 className="editorial-link inline-flex min-h-[44px] items-center border border-[var(--accent-primary)] bg-[var(--accent-primary)]/10 px-5 font-mono text-xs tracking-[0.04em] text-[var(--accent-primary)] transition-colors duration-200 hover:bg-[var(--accent-primary)] hover:text-[#0A0A0C]"
               >
-                Watch Oanki Showreel 2027
+                Watch Project: Arctic Leviathan
               </a>
               <CopyEmailButton variant="compact" />
             </div>
@@ -73,23 +73,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 1.5 FEATURED SHOWREEL: OANKI SHOWREEL 2027 */}
-      <section id="showreel" className="border-t border-[var(--border-subtle)] py-12 md:py-16">
+      {/* 1.5 FEATURED PROJECT: ARCTIC LEVIATHAN */}
+      <section id="arctic-leviathan" className="border-t border-[var(--border-subtle)] py-12 md:py-16">
         <div className="mx-auto max-w-[1400px] px-[clamp(20px,4vw,64px)]">
           <div className="mb-6 flex items-baseline justify-between gap-4">
             <h2 className="font-mono text-xs uppercase tracking-[0.06em] text-[var(--accent-primary)]">
-              Oanki Showreel 2027
+              Project: Arctic Leviathan
             </h2>
-            <span className="font-mono text-xs tracking-[0.04em] text-[var(--text-muted)]">
-              Showreel
-            </span>
           </div>
 
           <div className="cinema-card relative aspect-video w-full border border-[var(--border-subtle)] bg-[var(--bg-surface)]">
             <VideoEmbed
-              videoId="PcjtaYPRJ88"
-              title="Oanki Showreel 2027"
-              poster="/thumbnails/new_show_thumb.jpg"
+              videoId="d81X48ZTFE0"
+              title="Project: Arctic Leviathan"
+              poster="/thumbnails/Arctic_Leviathan.jpeg"
               sizes="(min-width: 1400px) 1272px, 100vw"
             />
           </div>
