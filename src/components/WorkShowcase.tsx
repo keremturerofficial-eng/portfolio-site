@@ -25,7 +25,7 @@ const WORKS: WorkItem[] = [
   {
     id: "unit-circle",
     videoId: "JF88Eko2hfA",
-    title: "The Unit Circle — Where Sine and Cosine Come From",
+    title: "The Unit Circle",
     poster: "/thumbnails/Unit_circle.png",
     description: "Where do sine and cosine actually come from?",
   },
