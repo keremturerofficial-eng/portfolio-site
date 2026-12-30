@@ -10,7 +10,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 items-center gap-8 px-[clamp(20px,4vw,64px)] md:grid-cols-12 md:gap-6">
           <div className="flex flex-col gap-6 md:col-span-8 lg:col-span-9">
             <h1 className="text-[clamp(1.1rem,1.75vw,1.65rem)] font-medium leading-[1.2] tracking-[-0.025em] text-[var(--text-primary)] lg:whitespace-nowrap">
-              Kerem Türer — Creative Director | AI Film, Sound &amp; Post-Production
+              Kerem Türer — Creative Director
             </h1>
 
             <p className="max-w-[62ch] text-[0.9375rem] leading-[1.65] text-[var(--text-secondary)]">
